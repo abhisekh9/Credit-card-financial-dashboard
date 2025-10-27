@@ -1,0 +1,60 @@
+DATA PROCESSING SUMMARY
+============================================================
+
+Processing Date: 2025-10-28 00:51:03
+Total Records: 10293
+Total Columns: 39
+
+COLUMN INFORMATION:
+------------------------------------------------------------
+Client_Num                          int64
+Card_Category                      object
+Annual_Fees                         int64
+Activation_30_Days                  int64
+Customer_Acq_Cost                   int64
+Week_Start_Date            datetime64[ns]
+Week_Num                           object
+Qtr                                object
+current_year                        int64
+Credit_Limit                      float64
+Total_Revolving_Bal                 int64
+Total_Trans_Amt                     int64
+Total_Trans_Vol                     int64
+Avg_Utilization_Ratio             float64
+Use Chip                           object
+Exp Type                           object
+Interest_Earned                   float64
+Delinquent_Acc                      int64
+Customer_Age                        int64
+Gender                             object
+Dependent_Count                     int64
+Education_Level                    object
+Marital_Status                     object
+state_cd                           object
+Zipcode                             int64
+Car_Owner                          object
+House_Owner                        object
+Personal_loan                      object
+contact                            object
+Customer_Job                       object
+Income                              int64
+Cust_Satisfaction_Score             int64
+Age_Group                        category
+Income_Group                     category
+Avg_Trans_Value                   float64
+Utilization_Category             category
+Month                               int32
+Month_Name                         object
+Payment_Status                     object
+
+NUMERIC SUMMARY:
+------------------------------------------------------------
+         Client_Num   Annual_Fees  Activation_30_Days  Customer_Acq_Cost                Week_Start_Date  current_year  Credit_Limit  Total_Revolving_Bal  Total_Trans_Amt  Total_Trans_Vol  Avg_Utilization_Ratio  Interest_Earned  Delinquent_Acc  Customer_Age  Dependent_Count       Zipcode         Income  Cust_Satisfaction_Score  Avg_Trans_Value         Month
+count  1.029300e+04  10293.000000        10293.000000       10293.000000                          10293       10293.0  10293.000000         10293.000000     10293.000000     10293.000000           10293.000000     10293.000000    10293.000000  10293.000000     10293.000000  10293.000000   10293.000000             10293.000000     10293.000000  10293.000000
+mean   7.425987e+08    291.606917            0.574565          96.294569  2023-07-01 07:31:52.795103488        2023.0   8642.414845          1163.970174      4423.688040        64.824055               0.274535       775.525096        0.060624     46.269795         2.346838  91660.857379   57087.319829                 3.194695        63.194065      6.507044
+min    7.080821e+08     95.000000            0.000000          40.000000            2023-01-01 00:00:00        2023.0   1438.300000             0.000000       510.000000        10.000000               0.000000        42.140000        0.000000     21.000000         0.000000  53010.000000    1250.000000                 1.000000        19.137931      1.000000
+25%    7.131155e+08    195.000000            0.000000          79.000000            2023-04-02 00:00:00        2023.0   2558.000000           396.000000      2156.000000        45.000000               0.023000       325.620000        0.000000     41.000000         1.000000  91750.000000   22624.000000                 2.000000        47.526316      4.000000
+50%    7.180932e+08    295.000000            1.000000          95.000000            2023-07-02 00:00:00        2023.0   4555.000000          1278.000000      3902.000000        67.000000               0.176000       559.650000        0.000000     46.000000         2.000000  91750.000000   44776.000000                 3.000000        55.797468      7.000000
+75%    7.785732e+08    395.000000            1.000000         112.000000            2023-10-01 00:00:00        2023.0  11086.000000          1784.000000      4745.000000        81.000000               0.501000       962.940000        0.000000     52.000000         3.000000  91750.000000   76456.000000                 4.000000        65.492958     10.000000
+max    9.689362e+08    500.000000            1.000000         172.000000            2023-12-31 00:00:00        2023.0  34516.000000          2517.000000     79463.000000       139.000000               0.999000      4785.000000        1.000000     73.000000         5.000000  99504.000000  515324.000000                 5.000000      1135.185714     12.000000
+std    4.510040e+07    118.498887            0.494433          25.791600                            NaN           0.0   9097.242128           814.497169      3496.334239        23.509308               0.275214       723.920495        0.238650      8.096939         1.300460   1720.562915   46490.112827                 1.267084        32.036054      3.495079
